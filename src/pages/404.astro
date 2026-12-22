@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="404 - Page not found">
+  <div class="min-h-screen flex items-center justify-center bg-background">
+    <div class="text-center px-4">
+      <h1 class="text-6xl font-bold text-primary mb-4">404</h1>
+      <p class="text-xl text-muted-foreground mb-8">
+        Page not found
+      </p>
+      <a
+        href="/"
+        class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 text-primary-foreground h-14 px-8 text-lg rounded-xl bg-gradient-hero hover:opacity-90 shadow-soft"
+      >
+        Back to home
+      </a>
+    </div>
+  </div>
+</BaseLayout>

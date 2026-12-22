@@ -1,0 +1,5 @@
+# This directory contains private PDF files for download
+# Files in this directory should NOT be committed to git (except this .gitkeep)
+#
+# Expected files:
+# - first-steps.pdf (English, for product SKU p001 "First Steps")

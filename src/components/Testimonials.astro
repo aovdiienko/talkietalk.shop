@@ -1,0 +1,115 @@
+---
+import { Star, Instagram } from 'lucide-react';
+
+const testimonials = [
+  {
+    name: 'Liliana',
+    instagram: '',
+    content:
+      'He has become more attentive and a little calmer, he repeats more, understands spoken language better, and can spend more time at the table doing tasks. Thank you so much for your work!',
+    rating: 5,
+    avatar: 'L',
+  },
+  {
+    name: 'Natalia',
+    instagram: '',
+    content:
+      "Good afternoon. I want to thank you once again for your consultation. Your recommendations really help. New words have appeared. And although he doesn't say the whole word yet, only the first syllable in type 1 of the syllable structure, the syllable is already the way it should be, not just repetition in his own language. Thank you sincerely once again. I will keep working.",
+    rating: 5,
+    avatar: 'N',
+  },
+  {
+    name: 'Aliya',
+    instagram: '',
+    content:
+      'We are so glad we found such a specialist! My son and I went to a big speech therapy center for two months, where there were lots of sessions and it cost much more, but he did not repeat a single sound there and we saw no results at all. With you, he started repeating from the very first session! Only a month has passed, and my child is already speaking in words! Thank you for finding the right approach, sparking his interest in the sessions and teaching him to talk!',
+    rating: 5,
+    avatar: 'A',
+  },
+  {
+    name: 'Iryna',
+    instagram: '',
+    content:
+      'I really liked the consultation, the approach to my child, and the developmental assessment at the end. Thank you for pointing me in the right direction. I have already started practicing, more loudly and syllable by syllable, the words he actually used to mispronounce, and there are results. Of course it does not happen all at once, it is ongoing work. Thank you also for noticing Mark\'s weak spot. I am now getting more interested in phonemic awareness and will try to work on this area in more depth. Thank you for your work.',
+    rating: 5,
+    avatar: 'I',
+  },
+  {
+    name: 'Oksana',
+    instagram: '',
+    content:
+      'I am satisfied, I can see results. He has started repeating after us more, and talking more in general. I try to say some words syllable by syllable so that he repeats them, and he says 2-3 syllables.',
+    rating: 5,
+    avatar: 'O',
+  },
+  {
+    name: 'Yevheniia',
+    instagram: '',
+    content:
+      'Thank you for your work.\n We are already talking very well.',
+    rating: 5,
+    avatar: 'Y',
+  },
+];
+---
+
+<section
+  id="testimonials"
+  class="py-8 px-4 sm:px-6 lg:px-8 bg-muted/30"
+>
+  <div class="container mx-auto max-w-7xl">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-3 mb-4">
+        Moms' reviews
+      </h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+      {testimonials.map((testimonial) => (
+        <div class="rounded-lg border bg-card text-card-foreground p-6 hover:shadow-soft transition-all duration-300 border-0">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="h-12 w-12 rounded-full bg-primary/20 text-primary flex items-center justify-center">
+              <span class="text-sm font-semibold">{testimonial.avatar}</span>
+            </div>
+            <div>
+              <div class="font-semibold text-foreground">
+                {testimonial.name}
+              </div>
+              <div class="text-sm text-muted-foreground">
+                {testimonial.instagram}
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-1 mb-3">
+            {[...Array(5)].map((_, i) => (
+              <Star
+                className={`h-4 w-4 ${
+                  i < testimonial.rating
+                    ? 'fill-accent text-accent'
+                    : 'text-muted'
+                }`}
+              />
+            ))}
+          </div>
+
+          <p class="text-muted-foreground leading-relaxed text-sm whitespace-pre-line">
+            "{testimonial.content}"
+          </p>
+        </div>
+      ))}
+    </div>
+
+    <div class="text-center mt-10">
+      <a
+        href="https://www.instagram.com/talkie_talk___"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 text-primary hover:text-primary/80 font-medium transition-colors"
+      >
+        <Instagram className="h-5 w-5" />
+        Read more reviews on my Instagram
+      </a>
+    </div>
+  </div>
+</section>

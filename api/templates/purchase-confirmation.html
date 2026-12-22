@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank you for your purchase!</title>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      font-family: 'Nunito', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fffbf7;
+      color: #2e2622;
+    "
+  >
+    <!-- Main Container -->
+    <table
+      role="presentation"
+      cellspacing="0"
+      cellpadding="0"
+      border="0"
+      width="100%"
+      style="background-color: #fffbf7"
+    >
+      <tr>
+        <td style="padding: 40px 20px">
+          <!-- Email Content Container -->
+          <table
+            role="presentation"
+            cellspacing="0"
+            cellpadding="0"
+            border="0"
+            width="100%"
+            style="
+              max-width: 600px;
+              margin: 0 auto;
+              background-color: #ffffff;
+              border-radius: 16px;
+              box-shadow: 0 4px 20px -4px rgba(200, 100, 80, 0.1);
+              overflow: hidden;
+            "
+          >
+            <!-- Header with Gradient -->
+            <tr>
+              <td
+                style="
+                  background: linear-gradient(135deg, #e8734a 0%, #e896b0 100%);
+                  padding: 40px 40px 30px 40px;
+                  text-align: center;
+                "
+              >
+                <h1
+                  style="
+                    margin: 0;
+                    color: #ffffff;
+                    font-size: 28px;
+                    font-weight: 700;
+                    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+                  "
+                >
+                  Thank you for your purchase!
+                </h1>
+                <p
+                  style="
+                    margin: 10px 0 0 0;
+                    color: rgba(255, 255, 255, 0.9);
+                    font-size: 16px;
+                  "
+                >
+                  Your order has been placed successfully
+                </p>
+              </td>
+            </tr>
+
+            <!-- Success Icon -->
+            <tr>
+              <td style="text-align: center; padding: 30px 40px 20px 40px">
+                <div
+                  style="
+                    display: inline-block;
+                    width: 80px;
+                    height: 80px;
+                    background: linear-gradient(
+                      135deg,
+                      #7fd9b9 0%,
+                      #b8e8d4 100%
+                    );
+                    border-radius: 50%;
+                    line-height: 80px;
+                    text-align: center;
+                  "
+                >
+                  <span style="font-size: 40px; color: #ffffff">&#10003;</span>
+                </div>
+              </td>
+            </tr>
+
+            <!-- Greeting -->
+            <tr>
+              <td style="padding: 0 40px 20px 40px; text-align: center">
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 18px;
+                    color: #2e2622;
+                    line-height: 1.6;
+                  "
+                >
+                  Hello,
+                  <strong style="color: #e8734a">{{customerName}}</strong>!
+                </p>
+                <p
+                  style="
+                    margin: 15px 0 0 0;
+                    font-size: 16px;
+                    color: #78706a;
+                    line-height: 1.6;
+                  "
+                >
+                  I am glad you chose my program for your child's development.
+                  Your purchase is complete!
+                </p>
+              </td>
+            </tr>
+
+            <!-- Order Details Card -->
+            <tr>
+              <td style="padding: 0 40px 30px 40px">
+                <table
+                  role="presentation"
+                  cellspacing="0"
+                  cellpadding="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background: linear-gradient(
+                      135deg,
+                      #f0faf6 0%,
+                      #fffbf0 100%
+                    );
+                    border-radius: 12px;
+                    border: 1px solid #e8e4e0;
+                  "
+                >
+                  <tr>
+                    <td style="padding: 25px">
+                      <h2
+                        style="
+                          margin: 0 0 20px 0;
+                          font-size: 18px;
+                          color: #2e2622;
+                          border-bottom: 2px solid #7fd9b9;
+                          padding-bottom: 10px;
+                        "
+                      >
+                        Order details
+                      </h2>
+
+                      <!-- Order Item -->
+                      <table
+                        role="presentation"
+                        cellspacing="0"
+                        cellpadding="0"
+                        border="0"
+                        width="100%"
+                      >
+                        <tr>
+                          <td style="padding: 10px 0; vertical-align: top">
+                            <p
+                              style="
+                                margin: 0;
+                                font-size: 16px;
+                                font-weight: 600;
+                                color: #2e2622;
+                              "
+                            >
+                              {{productName}}
+                            </p>
+                            <p
+                              style="
+                                margin: 5px 0 0 0;
+                                font-size: 14px;
+                                color: #78706a;
+                              "
+                            >
+                              Speech development program
+                            </p>
+                          </td>
+                          <td
+                            style="
+                              padding: 10px 0;
+                              text-align: right;
+                              vertical-align: top;
+                            "
+                          >
+                            <p
+                              style="
+                                margin: 0;
+                                font-size: 18px;
+                                font-weight: 700;
+                                color: #e8734a;
+                              "
+                            >
+                              ${{price}}
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <!-- Divider -->
+                      <div
+                        style="
+                          height: 1px;
+                          background-color: #e8e4e0;
+                          margin: 15px 0;
+                        "
+                      ></div>
+
+                      <!-- Order Info -->
+                      <table
+                        role="presentation"
+                        cellspacing="0"
+                        cellpadding="0"
+                        border="0"
+                        width="100%"
+                        style="font-size: 14px; color: #78706a"
+                      >
+                        <tr>
+                          <td style="padding: 5px 0">Order number:</td>
+                          <td
+                            style="
+                              padding: 5px 0;
+                              text-align: right;
+                              font-weight: 600;
+                              color: #2e2622;
+                            "
+                          >
+                            #{{orderId}}
+                          </td>
+                        </tr>
+                        <tr>
+                          <td style="padding: 5px 0">Date:</td>
+                          <td
+                            style="
+                              padding: 5px 0;
+                              text-align: right;
+                              font-weight: 600;
+                              color: #2e2622;
+                            "
+                          >
+                            {{orderDate}}
+                          </td>
+                        </tr>
+                        <tr>
+                          <td style="padding: 5px 0">Payment method:</td>
+                          <td
+                            style="
+                              padding: 5px 0;
+                              text-align: right;
+                              font-weight: 600;
+                              color: #2e2622;
+                            "
+                          >
+                            {{paymentMethod}}
+                          </td>
+                        </tr>
+                      </table>
+
+                      <!-- Divider -->
+                      <div
+                        style="
+                          height: 1px;
+                          background-color: #e8e4e0;
+                          margin: 15px 0;
+                        "
+                      ></div>
+
+                      <!-- Total -->
+                      <table
+                        role="presentation"
+                        cellspacing="0"
+                        cellpadding="0"
+                        border="0"
+                        width="100%"
+                      >
+                        <tr>
+                          <td
+                            style="
+                              font-size: 16px;
+                              font-weight: 600;
+                              color: #2e2622;
+                            "
+                          >
+                            Total:
+                          </td>
+                          <td
+                            style="
+                              text-align: right;
+                              font-size: 22px;
+                              font-weight: 700;
+                              color: #e8734a;
+                            "
+                          >
+                            ${{price}}
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Download Button -->
+            <tr>
+              <td style="padding: 0 40px 30px 40px; text-align: center">
+                <p style="margin: 0 0 20px 0; font-size: 16px; color: #2e2622">
+                  Download your program using the link below:
+                </p>
+                <a
+                  href="{{downloadUrl}}"
+                  style="
+                    display: inline-block;
+                    background: linear-gradient(
+                      135deg,
+                      #e8734a 0%,
+                      #e896b0 100%
+                    );
+                    color: #ffffff;
+                    text-decoration: none;
+                    padding: 16px 40px;
+                    border-radius: 12px;
+                    font-size: 16px;
+                    font-weight: 600;
+                    box-shadow: 0 4px 15px rgba(232, 115, 74, 0.3);
+                  "
+                >
+                  Download the program
+                </a>
+                <p style="margin: 15px 0 0 0; font-size: 13px; color: #78706a">
+                  The link is valid for 48 hours (up to 10 downloads)
+                </p>
+              </td>
+            </tr>
+
+            <!-- Info Box -->
+            <tr>
+              <td style="padding: 0 40px 30px 40px">
+                <table
+                  role="presentation"
+                  cellspacing="0"
+                  cellpadding="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #fff9f0;
+                    border-radius: 12px;
+                    border-left: 4px solid #f5d45a;
+                  "
+                >
+                  <tr>
+                    <td style="padding: 20px">
+                      <p
+                        style="
+                          margin: 0;
+                          font-size: 14px;
+                          color: #2e2622;
+                          line-height: 1.6;
+                        "
+                      >
+                        <strong style="color: #e8734a">Tip:</strong>
+                        Save the file in a safe place on your device so you
+                        can access it at any time.
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Support Section -->
+            <tr>
+              <td style="padding: 0 40px 30px 40px; text-align: center">
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 15px;
+                    color: #78706a;
+                    line-height: 1.6;
+                  "
+                >
+                  Have questions? I am always happy to help!<br />
+                  Write to me:
+                  <a
+                    href="mailto:support@mamalogoped.com"
+                    style="
+                      color: #e8734a;
+                      text-decoration: none;
+                      font-weight: 600;
+                    "
+                    >support@mamalogoped.com</a
+                  >
+                </p>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td
+                style="
+                  background-color: #faf5f0;
+                  padding: 30px 40px;
+                  text-align: center;
+                  border-top: 1px solid #e8e4e0;
+                "
+              >
+                <p
+                  style="
+                    margin: 0 0 10px 0;
+                    font-size: 18px;
+                    font-weight: 700;
+                    color: #e8734a;
+                  "
+                >
+                  Speech Development Consultant
+                </p>
+                <p style="margin: 0 0 15px 0; font-size: 14px; color: #78706a">
+                  Helping moms develop their children's speech at home
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #a09a94">
+                  © {{year}} Speech Development Consultant. All rights reserved.
+                </p>
+              </td>
+            </tr>
+          </table>
+
+          <!-- Email Footer Note -->
+          <table
+            role="presentation"
+            cellspacing="0"
+            cellpadding="0"
+            border="0"
+            width="100%"
+            style="max-width: 600px; margin: 20px auto 0 auto"
+          >
+            <tr>
+              <td style="text-align: center; padding: 0 20px">
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 12px;
+                    color: #a09a94;
+                    line-height: 1.5;
+                  "
+                >
+                  You received this email because you made a purchase on
+                  mamalogoped.com.<br />
+                  If you did not make this purchase, please contact us.
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

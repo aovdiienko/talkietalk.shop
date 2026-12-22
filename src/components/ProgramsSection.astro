@@ -1,0 +1,38 @@
+---
+import ProgramCard from '@/components/islands/ProgramCard';
+import firstStepsImage from '@/assets/first_steps.png';
+
+const programs = [
+  {
+    name: 'Speech Launch Program "First Steps"',
+    picture: firstStepsImage.src,
+    ageRange: 'ages 1.5 to 4',
+    description:
+      "Detailed tasks and games that you can easily do at home. My recommendations will help you track your child's progress.",
+    price: 49,
+  },
+];
+---
+
+<section id="programs" class="py-8 px-4 sm:px-6 lg:px-8 bg-background">
+  <div class="container mx-auto max-w-7xl">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-3 mb-4">
+        My programs
+      </h2>
+    </div>
+
+    <div class="flex justify-center">
+      {programs.map((program) => (
+        <ProgramCard
+          client:visible
+          name={program.name}
+          ageRange={program.ageRange}
+          picture={program.picture}
+          description={program.description}
+          price={program.price}
+        />
+      ))}
+    </div>
+  </div>
+</section>

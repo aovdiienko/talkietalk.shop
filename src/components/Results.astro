@@ -1,0 +1,76 @@
+---
+import {
+  Eye,
+  Hand,
+  Heart,
+  Brain,
+  Lightbulb,
+  Puzzle,
+  Copy,
+  Music,
+  MessageCircle,
+} from 'lucide-react';
+
+const results = [
+  {
+    icon: Eye,
+    text: 'Emerging and improved eye contact',
+  },
+  {
+    icon: Hand,
+    text: 'Emerging and improved pointing gesture',
+  },
+  {
+    icon: Heart,
+    text: 'Greater motivation to communicate',
+  },
+  {
+    icon: Brain,
+    text: 'Improved attention',
+  },
+  {
+    icon: Lightbulb,
+    text: 'Improved thinking skills',
+  },
+  {
+    icon: Puzzle,
+    text: 'Development of gross and fine motor skills',
+  },
+  {
+    icon: Copy,
+    text: 'Emerging and improved imitation skills',
+  },
+  {
+    icon: Music,
+    text: 'First sounds and syllables',
+  },
+  {
+    icon: MessageCircle,
+    text: 'First words',
+  },
+];
+---
+
+<section id="results" class="py-0 px-4 sm:px-6 lg:px-8 bg-background">
+  <div class="container mx-auto max-w-7xl">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+        Results you can achieve
+      </h2>
+      <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+        By following the speech launch program, you will achieve:
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      {results.map((result) => (
+        <div class="flex items-center gap-4 bg-card p-5 rounded-xl shadow-card hover:shadow-soft transition-all duration-300">
+          <div class="w-12 h-12 bg-secondary/30 rounded-xl flex items-center justify-center flex-shrink-0">
+            <result.icon className="h-6 w-6 text-primary" />
+          </div>
+          <p class="text-foreground font-medium">{result.text}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

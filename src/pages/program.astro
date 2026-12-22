@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/islands/Header';
+import AboutProgram from '../components/AboutProgram.astro';
+import Results from '../components/Results.astro';
+import PurchaseSection from '../components/islands/PurchaseSection';
+import Footer from '../components/Footer.astro';
+import { ChevronLeft } from 'lucide-react';
+---
+
+<BaseLayout>
+  <main class="min-h-screen scroll-smooth">
+    <Header client:load />
+    <div class="pt-20">
+      <div class="container mx-auto max-w-7xl px-4 py-4">
+        <a
+          href="/"
+          class="inline-flex items-center text-muted-foreground hover:text-primary transition-colors -ml-2.5"
+        >
+          <ChevronLeft className="h-8 w-8" />
+        </a>
+      </div>
+      <AboutProgram />
+      <Results />
+      <PurchaseSection client:load />
+    </div>
+    <Footer />
+  </main>
+</BaseLayout>

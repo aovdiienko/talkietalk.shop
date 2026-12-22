@@ -1,0 +1,91 @@
+---
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Preschool Speech Development Consultant | Speech Launch Program",
+  description = "A speech launch program for children aged 1.5 to 4. Help your child start talking at home with detailed instructions and ready-to-use materials."
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Speech Development Consultant" />
+    <meta
+      name="keywords"
+      content="speech therapist, speech development, child speech therapist, speech launch program, child speech, activities at home"
+    />
+
+    <link rel="canonical" href="https://talkietalk.shop/" />
+
+    <meta property="og:url" content="https://talkietalk.shop/" />
+    <meta property="og:title" content={title} />
+    <meta
+      property="og:description"
+      content="With my program, you'll be able to get your child talking. A detailed 4-week activity plan."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://talkietalk.shop/mama-logoped-screen-reduced.png"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://talkietalk.shop/mama-logoped-screen-reduced.png"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Speech Launch Program",
+      "description": description,
+      "provider": {
+        "@type": "Organization",
+        "name": "Speech Development Consultant",
+        "url": "https://talkietalk.shop"
+      },
+      "url": "https://talkietalk.shop",
+      "inLanguage": "en",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Parents of children aged 1.5-4"
+      }
+    })} />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZJRGB1GC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-EBZJRGB1GC');
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <slot />
+  </body>
+</html>
+
+<style is:global>
+  @import '../styles/global.css';
+</style>

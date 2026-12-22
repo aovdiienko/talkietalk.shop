@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 28 100% 98%;
+    --foreground: 20 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 20% 15%;
+
+    --primary: 12 88% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 165 75% 75%;
+    --secondary-foreground: 20 20% 15%;
+
+    --muted: 28 60% 95%;
+    --muted-foreground: 20 15% 45%;
+
+    --accent: 45 95% 70%;
+    --accent-foreground: 20 20% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 28 40% 90%;
+    --input: 28 40% 90%;
+    --ring: 12 88% 65%;
+
+    --radius: 1rem;
+
+    --gradient-hero: linear-gradient(
+      135deg,
+      hsl(12 88% 65%) 0%,
+      hsl(340 82% 75%) 100%
+    );
+    --gradient-soft: linear-gradient(
+      180deg,
+      hsl(28 100% 98%) 0%,
+      hsl(340 70% 97%) 100%
+    );
+    --gradient-card: linear-gradient(
+      135deg,
+      hsl(165 75% 95%) 0%,
+      hsl(45 95% 95%) 100%
+    );
+
+    --shadow-soft: 0 10px 40px -10px hsl(12 88% 65% / 0.2);
+    --shadow-card: 0 4px 20px -4px hsl(12 50% 50% / 0.1);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 20 25% 10%;
+    --foreground: 28 100% 98%;
+
+    --card: 20 20% 15%;
+    --card-foreground: 28 100% 98%;
+
+    --popover: 20 20% 15%;
+    --popover-foreground: 28 100% 98%;
+
+    --primary: 12 88% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 165 55% 45%;
+    --secondary-foreground: 28 100% 98%;
+
+    --muted: 20 20% 20%;
+    --muted-foreground: 28 30% 65%;
+
+    --accent: 45 85% 55%;
+    --accent-foreground: 28 100% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 28 100% 98%;
+
+    --border: 20 20% 25%;
+    --input: 20 20% 25%;
+    --ring: 12 88% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family:
+      'Nunito',
+      system-ui,
+      -apple-system,
+      sans-serif;
+  }
+}
+
+@layer utilities {
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.8s ease-out;
+  }
+}
+
+.whitespace-pre-line {
+  white-space: pre-line;
+}
+
+.container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}

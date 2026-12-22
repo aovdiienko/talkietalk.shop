@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/private-files
+
+Sitemap: https://talkietalk.shop/sitemap.xml

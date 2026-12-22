@@ -1,0 +1,15 @@
+node_modules
+dist
+build
+.turbo
+.parcel-cache
+.next
+.output
+public
+coverage
+*.lock
+package-lock.json
+bun.lockb
+/.vite
+.env
+/*.log
